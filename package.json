@@ -1,0 +1,47 @@
+{
+  "name": "bug-report-widget",
+  "version": "1.0.0",
+  "description": "Floating bug-report button for React/Next.js apps — captures a full-page screenshot, console logs, and sends a report via email.",
+  "keywords": ["bug-report", "react", "nextjs", "screenshot", "debug"],
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trihead/bug-report-widget.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./nextjs": {
+      "import": "./dist/nextjs.js",
+      "types": "./dist/nextjs.d.ts"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "next": ">=14",
+    "lucide-react": ">=0.400.0",
+    "html-to-image": ">=1.11.0"
+  },
+  "peerDependenciesMeta": {
+    "next": { "optional": true },
+    "resend": { "optional": true }
+  },
+  "optionalDependencies": {
+    "resend": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
